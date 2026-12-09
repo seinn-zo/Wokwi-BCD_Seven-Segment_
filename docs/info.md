@@ -8,11 +8,9 @@ You can also include images in this folder and reference them in the markdown. E
 -->
 
 ## How it works
-
 turning individual light segments on and off in different combinations to form numbers (0–9)
 
-## How to test
-
+##How to test
 | Digit | ABCD    | segment a | segment b | segment c | segment d | segment e | segment f | segment g |
 |-------|---------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
 | 0     | 0000    | 1         | 1         | 1         | 1         | 1         | 1         | 0         |
@@ -26,6 +24,3 @@ turning individual light segments on and off in different combinations to form n
 | 8     | 0001    | 1         | 1         | 1         | 1         | 1         | 1         | 1         |
 | 9     | 1001    | 1         | 1         | 1         | 1         | 0         | 1         | 1         |
 
-## External hardware
-
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
