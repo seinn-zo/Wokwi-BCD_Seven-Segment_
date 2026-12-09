@@ -9,11 +9,22 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+turning individual light segments on and off in different combinations to form numbers (0–9)
 
 ## How to test
 
-Explain how to use your project
+| Digit | ABCD    | segment a | segment b | segment c | segment d | segment e | segment f | segment g |
+|-------|---------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
+| 0     | 0000    | 1         | 1         | 1         | 1         | 1         | 1         | 0         |
+| 1     | 1000    | 0         | 1         | 1         | 0         | 0         | 0         | 0         |
+| 2     | 0100    | 1         | 1         | 0         | 1         | 1         | 0         | 1         |
+| 3     | 1100    | 1         | 1         | 1         | 1         | 0         | 0         | 1         |
+| 4     | 0010    | 0         | 1         | 1         | 0         | 0         | 1         | 1         |
+| 5     | 1010    | 1         | 0         | 1         | 1         | 0         | 1         | 1         |
+| 6     | 0110    | 1         | 0         | 1         | 1         | 1         | 1         | 1         |
+| 7     | 1110    | 1         | 1         | 1         | 0         | 0         | 0         | 0         |
+| 8     | 0001    | 1         | 1         | 1         | 1         | 1         | 1         | 1         |
+| 9     | 1001    | 1         | 1         | 1         | 1         | 0         | 1         | 1         |
 
 ## External hardware
 
